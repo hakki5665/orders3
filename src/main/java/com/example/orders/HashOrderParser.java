@@ -19,3 +19,4 @@ public class HashOrderParser implements OrderParser {
                 .collect(Collectors.toList());
     }
 }
+//Изменения
